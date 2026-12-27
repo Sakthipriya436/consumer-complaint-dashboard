@@ -125,6 +125,8 @@ The following transformations were carried out in Power Query:
 -   Trimmed extra spaces and standardised company names to uppercase.
 -   Removed the unused `Date sent to company` column.
 -   Created additional **Year**, **Month**, and **Resolution** columns.
+-   Created a Custom Column in Power Query to convert US state abbreviations into their full state names.
+    Standardised state names to improve geographical identification and readability. Used the transformed state names for        state-level complaint analysis and geographical visualisations.
 
 ## Dashboard Pages
 
@@ -138,7 +140,7 @@ Total states
 **Visuals and filters** - Top five companies by complaint volume -
 Complaint date trend - Timely response donut chart - State slicer
 
-<img width="497" height="278" alt="page1" src="https://github.com/user-attachments/assets/2b64a709-16df-4fbb-94b5-bb6e28b7d056" />
+<img width="602" height="343" alt="complaint overview" src="https://github.com/user-attachments/assets/0f2c2597-47cf-41a0-96ca-5caf75bc4cfe" />
 
 
 ### 2. Product Analysis
@@ -149,7 +151,8 @@ Explores the products and issues associated with consumer complaints.
 
 **Visuals and filters** - Product bar chart and donut chart - Top
 sub-products - Issue analysis - State slicer
-<img width="497" height="281" alt="page2" src="https://github.com/user-attachments/assets/df8cd041-84e9-479b-bc56-8aea48a29fff" />
+
+<img width="604" height="340" alt="product analysis" src="https://github.com/user-attachments/assets/04fb2013-b2f7-4027-a306-ad0d366af73f" />
 
 
 ### 3. Geographical Analysis
@@ -162,7 +165,8 @@ responses
 
 **Visuals and filters** - State map - State complaint ranking - Detailed
 table - Monthly complaint trend - Product slicer
-<img width="499" height="279" alt="page3" src="https://github.com/user-attachments/assets/980c3319-f914-4a71-8ebd-7f32dded747f" />
+<img width="605" height="338" alt="geographical analysis" src="https://github.com/user-attachments/assets/ec3a080d-d7b4-4284-9896-ae85fe5e2b09" />
+
 
 ## Key Insights
 
